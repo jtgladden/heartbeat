@@ -6,7 +6,40 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA00001100000003000000AA /* heartbeat Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 7E3242AF7D8D465A88F5DDB3 /* heartbeat Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB00001100000002000000BB /* heartbeat Watch Widget.appex in Embed Watch Extensions */ = {isa = PBXBuildFile; fileRef = BB00001100000001000000BB /* heartbeat Watch Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CC00001100000002000000CC /* heartbeat Live Activity.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = CC00001100000001000000CC /* heartbeat Live Activity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D94D3B5F2FBF627E005F0995 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D94D3B5E2FBF627E005F0995 /* FirebaseCore */; };
+		D94D3B612FBF627E005F0995 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = D94D3B602FBF627E005F0995 /* FirebaseDatabase */; };
+		D95D5CC92FC10C48004B96B1 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = D95D5CC82FC10C48004B96B1 /* GoogleSignIn */; };
+		D95D5CCB2FC10C48004B96B1 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = D95D5CCA2FC10C48004B96B1 /* GoogleSignInSwift */; };
+		D95D5CCE2FC10C6D004B96B1 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D95D5CCD2FC10C6D004B96B1 /* FirebaseAuth */; };
+		FEED0001000000000000FEED /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = FEED0002000000000000FEED /* FirebaseMessaging */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
+		AA00001100000001000000AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D909387F2D779C76005DE1C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 722C856002104CCAA20F0185;
+			remoteInfo = "heartbeat Watch App";
+		};
+		BB00001100000003000000BB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D909387F2D779C76005DE1C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB00001100000008000000BB;
+			remoteInfo = "heartbeat Watch Widget";
+		};
+		CC00001100000003000000CC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D909387F2D779C76005DE1C1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC00001100000008000000CC;
+			remoteInfo = "heartbeat Live Activity";
+		};
 		D90938982D779C79005DE1C1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = D909387F2D779C76005DE1C1 /* Project object */;
@@ -23,15 +56,82 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		AA00001100000004000000AA /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				AA00001100000003000000AA /* heartbeat Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB0000110000000D000000BB /* Embed Watch Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BB00001100000002000000BB /* heartbeat Watch Widget.appex in Embed Watch Extensions */,
+			);
+			name = "Embed Watch Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000110000000D000000CC /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CC00001100000002000000CC /* heartbeat Live Activity.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		7E3242AF7D8D465A88F5DDB3 /* heartbeat Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "heartbeat Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB00001100000001000000BB /* heartbeat Watch Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "heartbeat Watch Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC00001100000001000000CC /* heartbeat Live Activity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "heartbeat Live Activity.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D90938872D779C76005DE1C1 /* heartbeat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = heartbeat.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D90938972D779C79005DE1C1 /* heartbeatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = heartbeatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D90938A12D779C79005DE1C1 /* heartbeatUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = heartbeatUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D95D5CD22FC10DF5004B96B1 /* Exceptions for "heartbeat" folder in "heartbeat" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D90938862D779C76005DE1C1 /* heartbeat */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		386F5A57509C4B7B83F387AB /* heartbeat Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "heartbeat Watch App";
+			sourceTree = "<group>";
+		};
+		BB00001100000009000000BB /* heartbeat Watch Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "heartbeat Watch Widget";
+			sourceTree = "<group>";
+		};
+		CC00001100000009000000CC /* heartbeat Live Activity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "heartbeat Live Activity";
+			sourceTree = "<group>";
+		};
 		D90938892D779C76005DE1C1 /* heartbeat */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D95D5CD22FC10DF5004B96B1 /* Exceptions for "heartbeat" folder in "heartbeat" target */,
+			);
 			path = heartbeat;
 			sourceTree = "<group>";
 		};
@@ -48,10 +148,37 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		BB00001100000006000000BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC00001100000006000000CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D143656638194AD49EEDC2CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D90938842D779C76005DE1C1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D94D3B612FBF627E005F0995 /* FirebaseDatabase in Frameworks */,
+				D95D5CCE2FC10C6D004B96B1 /* FirebaseAuth in Frameworks */,
+				D94D3B5F2FBF627E005F0995 /* FirebaseCore in Frameworks */,
+				FEED0001000000000000FEED /* FirebaseMessaging in Frameworks */,
+				D95D5CC92FC10C48004B96B1 /* GoogleSignIn in Frameworks */,
+				D95D5CCB2FC10C48004B96B1 /* GoogleSignInSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,8 +203,12 @@
 			isa = PBXGroup;
 			children = (
 				D90938892D779C76005DE1C1 /* heartbeat */,
+				386F5A57509C4B7B83F387AB /* heartbeat Watch App */,
 				D909389A2D779C79005DE1C1 /* heartbeatTests */,
 				D90938A42D779C79005DE1C1 /* heartbeatUITests */,
+				BB00001100000009000000BB /* heartbeat Watch Widget */,
+				CC00001100000009000000CC /* heartbeat Live Activity */,
+				D95D5CCC2FC10C6D004B96B1 /* Frameworks */,
 				D90938882D779C76005DE1C1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,13 +219,91 @@
 				D90938872D779C76005DE1C1 /* heartbeat.app */,
 				D90938972D779C79005DE1C1 /* heartbeatTests.xctest */,
 				D90938A12D779C79005DE1C1 /* heartbeatUITests.xctest */,
+				7E3242AF7D8D465A88F5DDB3 /* heartbeat Watch App.app */,
+				BB00001100000001000000BB /* heartbeat Watch Widget.appex */,
+				CC00001100000001000000CC /* heartbeat Live Activity.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D95D5CCC2FC10C6D004B96B1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		722C856002104CCAA20F0185 /* heartbeat Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB3C6E15EFB948B6BFE93880 /* Build configuration list for PBXNativeTarget "heartbeat Watch App" */;
+			buildPhases = (
+				F1D4FE5A3CAE42FFBEC615A2 /* Sources */,
+				D143656638194AD49EEDC2CB /* Frameworks */,
+				891BF226504445A2A588552B /* Resources */,
+				BB0000110000000D000000BB /* Embed Watch Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB00001100000004000000BB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				386F5A57509C4B7B83F387AB /* heartbeat Watch App */,
+			);
+			name = "heartbeat Watch App";
+			packageProductDependencies = (
+			);
+			productName = "heartbeat Watch App";
+			productReference = 7E3242AF7D8D465A88F5DDB3 /* heartbeat Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB00001100000008000000BB /* heartbeat Watch Widget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0000110000000C000000BB /* Build configuration list for PBXNativeTarget "heartbeat Watch Widget" */;
+			buildPhases = (
+				BB00001100000005000000BB /* Sources */,
+				BB00001100000006000000BB /* Frameworks */,
+				BB00001100000007000000BB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BB00001100000009000000BB /* heartbeat Watch Widget */,
+			);
+			name = "heartbeat Watch Widget";
+			packageProductDependencies = (
+			);
+			productName = "heartbeat Watch Widget";
+			productReference = BB00001100000001000000BB /* heartbeat Watch Widget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		CC00001100000008000000CC /* heartbeat Live Activity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC0000110000000C000000CC /* Build configuration list for PBXNativeTarget "heartbeat Live Activity" */;
+			buildPhases = (
+				CC00001100000005000000CC /* Sources */,
+				CC00001100000006000000CC /* Frameworks */,
+				CC00001100000007000000CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CC00001100000009000000CC /* heartbeat Live Activity */,
+			);
+			name = "heartbeat Live Activity";
+			packageProductDependencies = (
+			);
+			productName = "heartbeat Live Activity";
+			productReference = CC00001100000001000000CC /* heartbeat Live Activity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		D90938862D779C76005DE1C1 /* heartbeat */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D90938AB2D779C79005DE1C1 /* Build configuration list for PBXNativeTarget "heartbeat" */;
@@ -102,16 +311,26 @@
 				D90938832D779C76005DE1C1 /* Sources */,
 				D90938842D779C76005DE1C1 /* Frameworks */,
 				D90938852D779C76005DE1C1 /* Resources */,
+				AA00001100000004000000AA /* Embed Watch Content */,
+				CC0000110000000D000000CC /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				AA00001100000002000000AA /* PBXTargetDependency */,
+				CC00001100000004000000CC /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				D90938892D779C76005DE1C1 /* heartbeat */,
 			);
 			name = heartbeat;
 			packageProductDependencies = (
+				D94D3B5E2FBF627E005F0995 /* FirebaseCore */,
+				D94D3B602FBF627E005F0995 /* FirebaseDatabase */,
+				D95D5CC82FC10C48004B96B1 /* GoogleSignIn */,
+				D95D5CCA2FC10C48004B96B1 /* GoogleSignInSwift */,
+				D95D5CCD2FC10C6D004B96B1 /* FirebaseAuth */,
+				FEED0002000000000000FEED /* FirebaseMessaging */,
 			);
 			productName = heartbeat;
 			productReference = D90938872D779C76005DE1C1 /* heartbeat.app */;
@@ -171,7 +390,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1620;
-				LastUpgradeCheck = 1620;
+				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					D90938862D779C76005DE1C1 = {
 						CreatedOnToolsVersion = 16.2;
@@ -195,6 +414,10 @@
 			);
 			mainGroup = D909387E2D779C76005DE1C1;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D94D3B5D2FBF627E005F0995 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				D95D5CC72FC10C48004B96B1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D90938882D779C76005DE1C1 /* Products */;
 			projectDirPath = "";
@@ -203,11 +426,35 @@
 				D90938862D779C76005DE1C1 /* heartbeat */,
 				D90938962D779C79005DE1C1 /* heartbeatTests */,
 				D90938A02D779C79005DE1C1 /* heartbeatUITests */,
+				722C856002104CCAA20F0185 /* heartbeat Watch App */,
+				BB00001100000008000000BB /* heartbeat Watch Widget */,
+				CC00001100000008000000CC /* heartbeat Live Activity */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		891BF226504445A2A588552B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB00001100000007000000BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC00001100000007000000CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D90938852D779C76005DE1C1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,6 +479,20 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		BB00001100000005000000BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC00001100000005000000CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D90938832D779C76005DE1C1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -253,9 +514,31 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F1D4FE5A3CAE42FFBEC615A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		AA00001100000002000000AA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 722C856002104CCAA20F0185 /* heartbeat Watch App */;
+			targetProxy = AA00001100000001000000AA /* PBXContainerItemProxy */;
+		};
+		BB00001100000004000000BB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB00001100000008000000BB /* heartbeat Watch Widget */;
+			targetProxy = BB00001100000003000000BB /* PBXContainerItemProxy */;
+		};
+		CC00001100000004000000CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC00001100000008000000CC /* heartbeat Live Activity */;
+			targetProxy = CC00001100000003000000CC /* PBXContainerItemProxy */;
+		};
 		D90938992D779C79005DE1C1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = D90938862D779C76005DE1C1 /* heartbeat */;
@@ -269,6 +552,148 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		A2E650C5E9334DE788068BF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "heartbeat Watch App/heartbeat Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "heartbeat-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = heartbeat;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "heartbeat reads your heart rate for real-time sharing.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "heartbeat needs a workout session to monitor heart rate continuously.";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.jarom.heartbeat;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeat.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		BB0000110000000A000000BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "heartbeat Watch Widget/HeartbeatWatchWidget.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "heartbeat-Watch-Widget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = heartbeat;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeat.watchkitapp.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		BB0000110000000B000000BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "heartbeat Watch Widget/HeartbeatWatchWidget.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "heartbeat-Watch-Widget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = heartbeat;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeat.watchkitapp.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		CC0000110000000A000000CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "heartbeat-Live-Activity-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = heartbeat;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeat.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CC0000110000000B000000CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "heartbeat-Live-Activity-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = heartbeat;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeat.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D3B89A4D5E67483F9369D392 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "heartbeat Watch App/heartbeat Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "heartbeat-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = heartbeat;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "heartbeat reads your heart rate for real-time sharing.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "heartbeat needs a workout session to monitor heart rate continuously.";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.jarom.heartbeat;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeat.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 		D90938A92D779C79005DE1C1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -304,6 +729,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -327,6 +753,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -367,6 +794,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7VT9Q46GP7;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -383,6 +811,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -393,17 +822,27 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = heartbeat/heartbeat.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_ASSET_PATHS = "\"heartbeat/Preview Content\"";
 				DEVELOPMENT_TEAM = 7VT9Q46GP7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = heartbeat/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HeartSynced;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "heartbeat reads your heart rate from Apple Watch to display and share it.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "We will use your health data to track your heartrate";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "We will use your health data to track your heartrate";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -422,17 +861,27 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = heartbeat/heartbeat.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_ASSET_PATHS = "\"heartbeat/Preview Content\"";
 				DEVELOPMENT_TEAM = 7VT9Q46GP7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = heartbeat/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HeartSynced;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "heartbeat reads your heart rate from Apple Watch to display and share it.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "We will use your health data to track your heartrate";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "We will use your health data to track your heartrate";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -489,7 +938,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 7VT9Q46GP7;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeatUITests;
@@ -506,7 +954,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 7VT9Q46GP7;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jarom.heartbeatUITests;
@@ -521,6 +968,33 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		BB0000110000000C000000BB /* Build configuration list for PBXNativeTarget "heartbeat Watch Widget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB0000110000000A000000BB /* Debug */,
+				BB0000110000000B000000BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB3C6E15EFB948B6BFE93880 /* Build configuration list for PBXNativeTarget "heartbeat Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2E650C5E9334DE788068BF8 /* Debug */,
+				D3B89A4D5E67483F9369D392 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC0000110000000C000000CC /* Build configuration list for PBXNativeTarget "heartbeat Live Activity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC0000110000000A000000CC /* Debug */,
+				CC0000110000000B000000CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		D90938822D779C76005DE1C1 /* Build configuration list for PBXProject "heartbeat" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -558,6 +1032,58 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D94D3B5D2FBF627E005F0995 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.13.0;
+			};
+		};
+		D95D5CC72FC10C48004B96B1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D94D3B5E2FBF627E005F0995 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D94D3B5D2FBF627E005F0995 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		D94D3B602FBF627E005F0995 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D94D3B5D2FBF627E005F0995 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		D95D5CC82FC10C48004B96B1 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D95D5CC72FC10C48004B96B1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		D95D5CCA2FC10C48004B96B1 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D95D5CC72FC10C48004B96B1 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		D95D5CCD2FC10C6D004B96B1 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D94D3B5D2FBF627E005F0995 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		FEED0002000000000000FEED /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D94D3B5D2FBF627E005F0995 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D909387F2D779C76005DE1C1 /* Project object */;
 }
